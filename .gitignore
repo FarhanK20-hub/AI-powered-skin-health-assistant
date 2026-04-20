@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.env
+*.db
+.venv/
+venv/
+env/
+
+# Model and Data (Large Files)
+backend/ml/models/*.pth
+backend/ml/models/*.h5
+data/
+medmnist_data/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# Logs
+*.log
+logs/
+
